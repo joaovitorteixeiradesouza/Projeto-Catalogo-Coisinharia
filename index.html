@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!-- Adicionando Font Awesome para os ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+    <title>Coisinharia - Catálogo</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo"><img src="img/Logo2.png" alt="Logo Coisinharia"></a>
+            <div class="menu-hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#products">Produtos</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#news">Novidades</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <!-- Seção do Carrossel Banner -->
+        <section class="carousel-container">
+            <div class="carousel-slide">
+                <div class="carousel-item">
+                    <img src="img/Banner.jpeg" alt="Banner Produtos">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/Banner2.png" alt="Banner Preços">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/Banner3.png" alt="Banner Novidades">
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Produtos com Pesquisa -->
+        <section id="products" class="products-section">
+            <h2>Nossos Produtos</h2>
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Pesquise por um produto..." onkeyup="iniciarBusca()">
+                <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+            </div>
+            <div id="filtro-categorias-container" class="categories-container"></div>
+            <div class="card-container" id="card-container">
+                <!-- Cards dos produtos serão inseridos aqui pelo JavaScript -->
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section id="about" class="history-section">
+            <div class="history-content">
+                <h2>Sobre a Coisinharia</h2>
+                <p>Bem-vindo à Coisinharia: Onde cada detalhe tem um toque de carinho! 🐾☕
+                Aqui, nós acreditamos que a vida é feita de "coisinhas" que fazem a diferença.
+                Da alegria contagiante de um brinquedo novo para o seu pet até aquela caneca
+                personalizada que torna o seu café mais especial, selecionamos produtos que
+                unem utilidade e personalidade. Nossa missão é rechear o seu dia a dia com itens
+                criativos, divertidos e indispensáveis..</p>
+            </div>
+        </section>
+
+        <!-- Seção de Novidades -->
+        <section id="news" class="news-section">
+            <h2>Últimas Novidades</h2>
+            <div class="news-container">
+               
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Coisinharia. Todos os direitos reservados.</p>
+        <ul class="social-links">
+            <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+            <li><a href="#" target="_blank"><i class="fab fa-github"></i></a></li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
